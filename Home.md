@@ -22,3 +22,4 @@ I am creating a console application that allows a user to track their workouts.
 
 
 
+Constraints - The only constraint for this project is that it will be dotnet version 8 application and a console project as the user interface.
