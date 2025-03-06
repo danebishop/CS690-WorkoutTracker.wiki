@@ -16,6 +16,8 @@ BR2: Ethan wants to be able to track friends workouts of same type.
   * [Functional Requirement 5 : System will store data](https://github.com/danebishop/CS690-WorkoutTracker/issues/8)
   * [Functional Requirement 6 : User will logout](https://github.com/danebishop/CS690-WorkoutTracker/issues/9)
   * [Non-Functional Requirement 1 : Interface Should be easy to navigate](https://github.com/danebishop/CS690-WorkoutTracker/issues/7)
+  * [Non-Functional Requirement 2 : User Privacy Should Be Maintained](https://github.com/danebishop/CS690-WorkoutTracker/issues/12)
+  * [Non-Functional Requirement 3 : Application should accept as many different workouts as user wants](https://github.com/danebishop/CS690-WorkoutTracker/issues/13)
 * UC2: Report Individual Workout Data
   * [Functional Requirement 1 : User Logs In ](https://github.com/danebishop/CS690-WorkoutTracker/issues/1)
   * [Functional Requirement 7 : Choose Workout to examine data for](https://github.com/danebishop/CS690-WorkoutTracker/issues/5)
