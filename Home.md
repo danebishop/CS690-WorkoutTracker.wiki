@@ -7,7 +7,7 @@
  * BR2: Ethan wants to be able to track friends workouts of same type.
 
 
-### Use Cases 
+### [Use Cases ](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * UC1: Collect Workout Data
   * [Functional Requirement 1 : User Logs In ](https://github.com/danebishop/CS690-WorkoutTracker/issues/1)
   * [Functional Requirement 2 : User Chooses Workout ](https://github.com/danebishop/CS690-WorkoutTracker/issues/2)
