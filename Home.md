@@ -3,7 +3,9 @@
 
 
 ### Business Requirement
-I am creating a console application that allows a user to track their workouts and then look at the data of their individual performance or the performance of all users for a given workout. 
+BR1: Ethan needs an application that allows a him to track his workouts.
+BR2: Ethan wants to be able to track friends workouts of same type.
+
 
 ### Use Cases 
 * UC1: Collect Workout Data
