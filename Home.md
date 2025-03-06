@@ -9,11 +9,16 @@ I am creating a console application that allows a user to track their workouts.
   * [Functional Requirement 2 : User Chooses Workout ](https://github.com/danebishop/CS690-WorkoutTracker/issues/2)
   * [Functional Requirement 3 : Collect Exercise Time or Repetitions of Workout  ](https://github.com/danebishop/CS690-WorkoutTracker/issues/3)
   * [Functional Requirement 4 : Collect timestamp of Workout](https://github.com/danebishop/CS690-WorkoutTracker/issues/4)
+  * [Functional Requirement 5 : System will store data](https://github.com/danebishop/CS690-WorkoutTracker/issues/8)
+  * [Functional Requirement 6 : User will logout](https://github.com/danebishop/CS690-WorkoutTracker/issues/9)
   * [Non-Functional Requirement 1 : Interface Should be easy to navigate](https://github.com/danebishop/CS690-WorkoutTracker/issues/7)
 * UC2: Report Workout Data
   * [Functional Requirement 1 : User Logs In ](https://github.com/danebishop/CS690-WorkoutTracker/issues/1)
-  * [Functional Requirement 6 : Choose Workout to examine data for](https://github.com/danebishop/CS690-WorkoutTracker/issues/5)
-  * [Functional Requirement 7 : Report Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/issues/6)
+  * [Functional Requirement 7 : Choose Workout to examine data for](https://github.com/danebishop/CS690-WorkoutTracker/issues/5)
+  * [Functional Requirement 8 : Report Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/issues/6)
+  * [Non-Functional Requirement 1 : Interface Should be easy to navigate](https://github.com/danebishop/CS690-WorkoutTracker/issues/7)
 * UC3: Analyze Workout Data 
+  * [Functional Requirement 9 : User examines all data for a workout type](https://github.com/danebishop/CS690-WorkoutTracker/issues/10)
+
 
 
