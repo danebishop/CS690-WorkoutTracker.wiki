@@ -12,8 +12,8 @@
 5. User enters workout time or reps
 6. System stores workout data 
 7. System asks user if there is another workout to log
-*Postconditions: Workout data is stored and tagged with appropraite user, workout, time/reps
-*Frequency of use: Whenever a workout is completed 
+ * Postconditions: Workout data is stored and tagged with appropraite user, workout, time/reps
+ * Frequency of use: Whenever a workout is completed 
 
 # Use Case 2 - Report Individual Workout Data
 * ID: UC2
