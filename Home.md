@@ -5,6 +5,12 @@ I am creating a console application that allows a user to track their workouts.
 
 ### Use Cases 
 * UC1: Collect Workout Data
-** 
-* UC2: Analyze Workout Data
-* UC3: Report Workout Data
+  * [Functional Requirement 1 : User Logs In ](https://github.com/danebishop/CS690-WorkoutTracker/issues/1)
+  * [Functional Requirement 2 : User Chooses Workout ](https://github.com/danebishop/CS690-WorkoutTracker/issues/2)
+  * [Functional Requirement 3 : Collect Exercise Time or Repetitions of Workout  ](https://github.com/danebishop/CS690-WorkoutTracker/issues/3)
+  * [Functional Requirement 4 : Collect timestamp of Workout](https://github.com/danebishop/CS690-WorkoutTracker/issues/4)
+* UC2: Report Workout Data
+  * [Functional Requirement 1 : User Logs In ](https://github.com/danebishop/CS690-WorkoutTracker/issues/1)
+  * [Functional Requirement 5 : Choose Workout to examine data for](https://github.com/danebishop/CS690-WorkoutTracker/issues/5)
+  * [Functional Requirement 6 : Report Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/issues/6)
+* UC3: Analyze Workout Data (future versions)
