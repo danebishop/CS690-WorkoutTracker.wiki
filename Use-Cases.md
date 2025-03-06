@@ -64,7 +64,7 @@
 4. User chooses workout that has data 
 5. System reports out mean, median and mode for particular workout
 7. System asks user if there is another workout to analyze
-*Postconditions: User has now analyzed data 
-*Frequency of use: Whenever workout data analyzation is needed 
+ * Postconditions: User has now analyzed data 
+ * Frequency of use: Whenever workout data analyzation is needed 
 
 
