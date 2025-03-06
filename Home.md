@@ -1,7 +1,9 @@
 ### Welcome to the CS690-WorkoutTracker wiki!
+[Here is a link to my assignment prompt.](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Assignment-Prompt)
+
 
 ### Business Requirement
-I am creating a console application that allows a user to track their workouts. 
+I am creating a console application that allows a user to track their workouts and then look at the data of their individual performance or the performance of all users for a given workout. 
 
 ### Use Cases 
 * UC1: Collect Workout Data
