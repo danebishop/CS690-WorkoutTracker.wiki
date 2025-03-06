@@ -3,8 +3,8 @@
 
 
 ### Business Requirement
-BR1: Ethan needs an application that allows a him to track his workouts.
-BR2: Ethan wants to be able to track friends workouts of same type.
+ * BR1: Ethan needs an application that allows a him to track his workouts.
+ * BR2: Ethan wants to be able to track friends workouts of same type.
 
 
 ### Use Cases 
