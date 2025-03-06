@@ -26,6 +26,7 @@ BR2: Ethan wants to be able to track friends workouts of same type.
   * [Functional Requirement 8 : Report Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/issues/6)
 * UC4: Analyze Workout Data for individual  
   * [Functional Requirement 9 : User examines all data for a workout type](https://github.com/danebishop/CS690-WorkoutTracker/issues/10)
+  * [Functional Requirement 10 :  Analyze Data for a specific workout ](https://github.com/danebishop/CS690-WorkoutTracker/issues/11)
 
 
 
