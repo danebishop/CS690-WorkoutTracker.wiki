@@ -10,6 +10,7 @@
 ### [Use Cases ](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * UC1: Users Create An Account
   * [Functional Requirement 11 : New users can create an account](https://github.com/danebishop/CS690-WorkoutTracker/issues/14)
+ * [Non-Functional Requirement 1 : Interface Should be easy to navigate](https://github.com/danebishop/CS690-WorkoutTracker/issues/7)
   * [Non-Functional Requirement 2 : User Privacy Should Be Maintained](https://github.com/danebishop/CS690-WorkoutTracker/issues/12)
   * [Non-Functional Requirement 4 : Each user must have a unique username](https://github.com/danebishop/CS690-WorkoutTracker/issues/20)
 
@@ -21,14 +22,12 @@
   * [Functional Requirement 4 : Collect timestamp of Workout](https://github.com/danebishop/CS690-WorkoutTracker/issues/4)
   * [Functional Requirement 5 : System will store data](https://github.com/danebishop/CS690-WorkoutTracker/issues/8)
   * [Functional Requirement 6 : User will logout](https://github.com/danebishop/CS690-WorkoutTracker/issues/9)
-  * [Non-Functional Requirement 1 : Interface Should be easy to navigate](https://github.com/danebishop/CS690-WorkoutTracker/issues/7)
   * [Non-Functional Requirement 3 : Application should accept as many different workouts as user wants](https://github.com/danebishop/CS690-WorkoutTracker/issues/13)
 
 * UC3: Report Individual Workout Data
   * [Functional Requirement 1 : User Logs In ](https://github.com/danebishop/CS690-WorkoutTracker/issues/1)
   * [Functional Requirement 7 : Choose Workout to examine data for](https://github.com/danebishop/CS690-WorkoutTracker/issues/5)
   * [Functional Requirement 8 : Report Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/issues/6)
-  * [Non-Functional Requirement 1 : Interface Should be easy to navigate](https://github.com/danebishop/CS690-WorkoutTracker/issues/7)
   * [Non-Functional Requirement 2.1 : Individual workout data only available to user](https://github.com/danebishop/CS690-WorkoutTracker/issues/15)
 
 * UC4: Report Particular Workout Data For All Users
