@@ -26,7 +26,7 @@
 
 * UC3: Report Individual Workout Data
   * [Functional Requirement 7 : Choose Workout to examine data for](https://github.com/danebishop/CS690-WorkoutTracker/issues/5)
-  * [Functional Requirement 8 : Report Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/issues/6)
+  * [Functional Requirement 8 : Report Workout Data for Single User](https://github.com/danebishop/CS690-WorkoutTracker/issues/6)
   * [Non-Functional Requirement 2.1 : Individual workout data only available to user](https://github.com/danebishop/CS690-WorkoutTracker/issues/15)
 
 * UC4: Report Particular Workout Data For All Users
