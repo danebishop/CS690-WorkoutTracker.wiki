@@ -49,8 +49,9 @@
   * [Functional Requirement 12 : User Can Make A Group With Other Users ](https://github.com/danebishop/CS690-WorkoutTracker/issues/21)
   * [Functional Requirement 13 : Users Report and Analyze Info For a Workout in Their Group](https://github.com/danebishop/CS690-WorkoutTracker/issues/22)
 
-### Remainign Requirements
+### Remaining Requirements
+  * [Non-Functioanl Requirement 4 : Usability](https://github.com/danebishop/CS690-WorkoutTracker/issues/23)
 
 
-
-Constraints - The only constraint for this project is that it will be dotnet version 8 application and a console project as the user interface.
+### Constraints 
+This project will be dotnet version 8 application and a console project as the user interface.
