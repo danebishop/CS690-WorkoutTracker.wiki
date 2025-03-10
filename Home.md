@@ -45,6 +45,9 @@
   * [Functional Requirement 12 : Analyze data for a specific workout for all users ](https://github.com/danebishop/CS690-WorkoutTracker/issues/19)
   * [Non-Functional Requirement 2.2.2 : Users cannot see other usernames / timestamps ](https://github.com/danebishop/CS690-WorkoutTracker/issues/18)
 
+* UC7: Users Can Track Workout Sata of Thier Group
+
+
 
 
 Constraints - The only constraint for this project is that it will be dotnet version 8 application and a console project as the user interface.
