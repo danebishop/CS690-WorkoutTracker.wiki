@@ -23,24 +23,24 @@
   * [Non-Functional Requirement 1 : Interface Should be easy to navigate](https://github.com/danebishop/CS690-WorkoutTracker/issues/7)
   * [Non-Functional Requirement 3 : Application should accept as many different workouts as user wants](https://github.com/danebishop/CS690-WorkoutTracker/issues/13)
 
-* UC2: Report Individual Workout Data
+* UC3: Report Individual Workout Data
   * [Functional Requirement 1 : User Logs In ](https://github.com/danebishop/CS690-WorkoutTracker/issues/1)
   * [Functional Requirement 7 : Choose Workout to examine data for](https://github.com/danebishop/CS690-WorkoutTracker/issues/5)
   * [Functional Requirement 8 : Report Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/issues/6)
   * [Non-Functional Requirement 1 : Interface Should be easy to navigate](https://github.com/danebishop/CS690-WorkoutTracker/issues/7)
   * [Non-Functional Requirement 2.1 : Individual workout data only available to user](https://github.com/danebishop/CS690-WorkoutTracker/issues/15)
 
-* UC3: Report Particular Workout Data For All Users
+* UC4: Report Particular Workout Data For All Users
   * [Functional Requirement 7 : Choose Workout to examine data for](https://github.com/danebishop/CS690-WorkoutTracker/issues/5)
   * [Functional Requirement 8 : Report Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/issues/6)
   * [Non-Functional Requirement 2.2 : Users should not be able to see other user names / timestamps of workouts](https://github.com/danebishop/CS690-WorkoutTracker/issues/16)
 
-* UC4: Analyze Workout Data for individual  
+* UC5: Analyze Workout Data for individual  
   * [Functional Requirement 9 : User examines all data for a workout type](https://github.com/danebishop/CS690-WorkoutTracker/issues/10)
   * [Functional Requirement 10 :  Analyze Data for a specific workout ](https://github.com/danebishop/CS690-WorkoutTracker/issues/11)
   * [Non-Functional Requirement 2 : User Privacy Should Be Maintained](https://github.com/danebishop/CS690-WorkoutTracker/issues/12)
 
-* UC5: Analyze Workout Data for All Users
+* UC6: Analyze Workout Data for All Users
   * [Functional Requirement 9 : User examines all data for a workout type](https://github.com/danebishop/CS690-WorkoutTracker/issues/10)
   * [Functional Requirement 10 :  Analyze Data for a specific workout ](https://github.com/danebishop/CS690-WorkoutTracker/issues/11)
   * [Non-Functional Requirement 2 : User Privacy Should Be Maintained](https://github.com/danebishop/CS690-WorkoutTracker/issues/12)
