@@ -43,7 +43,7 @@
 * UC6: Analyze Workout Data for All Users
   * [Functional Requirement 9 : User examines all data for a workout type](https://github.com/danebishop/CS690-WorkoutTracker/issues/10)
   * [Functional Requirement 10 :  Analyze Data for a specific workout ](https://github.com/danebishop/CS690-WorkoutTracker/issues/11)
-  * [Non-Functional Requirement 2 : User Privacy Should Be Maintained](https://github.com/danebishop/CS690-WorkoutTracker/issues/12)
+  * [Non-Functional Requirement 2.2.2 : Users cannot see other usernames / timestamps ](https://github.com/danebishop/CS690-WorkoutTracker/issues/18)
 
 
 
