@@ -44,7 +44,7 @@
   * [Non-Functional Requirement 2.2.2 : Users cannot see other usernames / timestamps ](https://github.com/danebishop/CS690-WorkoutTracker/issues/18)
 
 * UC7: Users Can Track Workout Data of Their Group
-  * [Functional Requirement 12 : User Can Make A Group With Other Users ](https://github.com/danebishop/CS690-WorkoutTracker/issues/21)
+  * [Functional Requirement 15 : User Can Make A Group With Other Users ](https://github.com/danebishop/CS690-WorkoutTracker/issues/21)
   * [Functional Requirement 13 : Users Report and Analyze Info For a Workout in Their Group](https://github.com/danebishop/CS690-WorkoutTracker/issues/22)
 
 ### Remaining Requirements
