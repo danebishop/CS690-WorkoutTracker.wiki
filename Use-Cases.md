@@ -1,7 +1,7 @@
 # Use Case 1 - User Creates Login
 * ID: UC1
 * Description: User wants to create a login to use workout tracker
-* Actor : User wiching to track workouts 
+* Actor : User wishing to track workouts 
 * Preconditions: User has access to application. 
 * Trigger: User wishes to make an account 
 * Flow:
@@ -41,7 +41,7 @@
 * Flow:
 1. User opens app
 2. User chooses to **examine data** or login
-3. User chooses to analyze data or **report data**
+3. User chooses to analyze data or **report data** or look at group data
 4. User chooses to report all data or **their data only**
 5. User logs into console
 6. User chooses workout that has data for them
@@ -59,7 +59,7 @@
 * Flow:
 1. User opens app
 2. User chooses to **examine data** or login
-3. User chooses to analyze data or **report data**
+3. User chooses to analyze data or **report data** or look at group data
 4. User chooses to report **all data** or their data only 
 5. User chooses workout that has data 
 6. System reports out all data for particular workout with timestamps and minutes / reps (names not included)
@@ -76,12 +76,13 @@
 * Flow:
 1. User opens app
 2. User chooses to **examine data** or login
-3. User chooses to look at all data or **their data only**
-4. User logs into console
-5. User chooses to **analyze data** or report data 
-6. User chooses workout that has data 
-7. System reports out mean, median and mode for particular workout
-8. System asks user if there is another workout to analyze
+3. User chooses to **analyze data** or report data or look at group data
+4. User chooses to look at all data or **their data only**
+5. User logs into console
+6. User chooses to **analyze data** or report data 
+7. User chooses workout that has data 
+8. System reports out mean, median and mode for particular workout
+9. System asks user if there is another workout to analyze
  * Postconditions: User has now analyzed data 
  * Frequency of use: Whenever workout data analyzation is needed 
 
@@ -94,11 +95,27 @@
 * Flow:
 1. User opens app
 2. User chooses to **examine data** or login
-3. User chooses to look at **all data** or their data only
-4. User chooses to **analyze data** or report data 
-4. User chooses workout that has data 
-5. System reports out mean, median and mode for particular workout
-7. System asks user if there is another workout to analyze
+3. User chooses to **analyze data** or report data or look at group data
+4. User chooses to look at **all data** or their data only
+5. User chooses to **analyze data** or report data 
+6. User chooses workout that has data 
+7. System reports out mean, median and mode for particular workout
+8. System asks user if there is another workout to analyze
  * Postconditions: User has now analyzed data 
  * Frequency of use: Whenever workout data analyzation is needed 
 
+# Use Case 7 - Users Can Track Workout Data of Thier **Group**
+* ID: UC7
+* Description: User and user's friends want to track their workout data 
+* Actor : User/Users who want to track workout data together 
+* Preconditions: User has the Username of other users to track workout with 
+* Trigger: User wishes examine workout data for themselves and their friends
+* Flow:
+1. User chooses to **examine data** or login or create account
+3. User chooses to analyze data or report data or look at **group data**
+4. User chooses to group to look at that they are a memeber of (users will only see group options they have been enrolled in)
+6. User chooses workout that has data for at least one member of the group
+7. System reports out mean, median and mode for particular workout and then reports the last 3 workouts from each user with data in thatworkout 
+8. System asks user if there is another workout to analyzee
+ * Postconditions: User has now looked at data for thier group
+ * Frequency of use: Whenever a new user wants to look at their group data for a given workout 
