@@ -9,6 +9,7 @@
 
 ### [Use Cases ](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * UC1: Users Create An Account
+  * [Functional Requirement 11 : New users can create an account](https://github.com/danebishop/CS690-WorkoutTracker/issues/14)
   * [Non-Functional Requirement 2 : User Privacy Should Be Maintained](https://github.com/danebishop/CS690-WorkoutTracker/issues/12)
 
 
