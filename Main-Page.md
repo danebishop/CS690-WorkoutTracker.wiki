@@ -31,7 +31,7 @@
 
 * UC4: Report Particular Workout Data For All Users
   * [Functional Requirement 7 : Choose Workout to examine data for](https://github.com/danebishop/CS690-WorkoutTracker/issues/5)
-  * [Functional Requirement 8 : Report Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/issues/6)
+  * [Functional Requirement 14 : Report Workout Data for All Users](https://github.com/danebishop/CS690-WorkoutTracker/issues/26)
   * [Non-Functional Requirement 2.2 : Users should not be able to see other user names / timestamps of workouts](https://github.com/danebishop/CS690-WorkoutTracker/issues/16)
 
 * UC5: Analyze Workout Data for individual  
