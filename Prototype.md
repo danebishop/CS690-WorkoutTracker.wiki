@@ -1,5 +1,5 @@
 ### Main Login Window
-![image](https://github.com/user-attachments/assets/e3f1d962-a892-4dfc-a9ee-436b2e4b6b19)
+![image](https://github.com/user-attachments/assets/7c95aab9-8113-4515-b611-9d7d6746cdfd)
 ### Workout Report Window, Workout Selection
 ![image](https://github.com/user-attachments/assets/d88a51f4-5f72-4663-aaae-68dc70a330ea)
 ### Workout Tracking Login Window, Workout Selection, Reps / Time 
