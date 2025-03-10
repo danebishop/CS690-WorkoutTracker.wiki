@@ -50,8 +50,9 @@
   * [Functional Requirement 13 : Users Report and Analyze Info For a Workout in Their Group](https://github.com/danebishop/CS690-WorkoutTracker/issues/22)
 
 ### Remaining Requirements
-  * [Non-Functioanl Requirement 4 : Usability](https://github.com/danebishop/CS690-WorkoutTracker/issues/23)
-
+  * [Non-Functional Requirement 4 : Usability](https://github.com/danebishop/CS690-WorkoutTracker/issues/23)
+  * [Non-Functional Requirement 5 : Reliability](https://github.com/danebishop/CS690-WorkoutTracker/issues/24)
+  * [Non-Functional Requirement 6 : Availability](https://github.com/danebishop/CS690-WorkoutTracker/issues/25)
 
 ### Constraints 
 This project will be dotnet version 8 application and a console project as the user interface.
