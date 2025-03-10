@@ -11,6 +11,7 @@
 * UC1: Users Create An Account
   * [Functional Requirement 11 : New users can create an account](https://github.com/danebishop/CS690-WorkoutTracker/issues/14)
   * [Non-Functional Requirement 2 : User Privacy Should Be Maintained](https://github.com/danebishop/CS690-WorkoutTracker/issues/12)
+  * [Non-Functional Requirement 4 : Each user must have a unique username](https://github.com/danebishop/CS690-WorkoutTracker/issues/20)
 
 
 * UC2: Collect Workout Data
