@@ -1,5 +1,5 @@
 ### Welcome to the CS690-WorkoutTracker wiki!
-[Here is a link to Ehtan's Scenario.](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Scenario:-A-Day-in-the-Life-of-Ethan)
+[Here is a link to Ethan's Scenario.](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Scenario:-A-Day-in-the-Life-of-Ethan)
 
 
 ### Business Requirement
