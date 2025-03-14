@@ -15,25 +15,45 @@
  * Postconditions: Username and password are stored in a .txt file for later access 
  * Frequency of use: Whenever a new user wants to create profile 
 
-# Use Case 2 - Collect Workout Data
+# Use Case 2 - Collect Workout Data for new workout 
 * ID: UC2
 * Description: User wants to store their workout data for a given workout
 * Actor : User working out
 * Preconditions: User has an account. 
-* Trigger: User finished working out 
+* Trigger: User finished working out and wants to log a new workout 
 * Flow:
 1. User opens app
 2. User chooses to workout reports or **workout tracking** or create account
 3. User logs into console
-4. User chooses workout or enters a new one
-5. User enters workout time or reps
-6. System stores workout data 
-7. System asks user if there is another workout to log
- * Postconditions: Workout data is stored and tagged with appropraite user, workout, time/reps
+4. User chooses new workout
+5. User enters a new workout name
+6. User chooses to record repetitions or a timespan
+7. User enters thier workout reps or timespan
+8. System stores workout data 
+9. System asks user if there is another workout to log
+ * Postconditions: Workout data is stored and tagged with appropraite user, workout, time/reps, timestamp
  * Frequency of use: Whenever a workout is completed 
 
-# Use Case 3 - Report Individual Workout Data
-* ID: UC3
+# Use Case 3 - Collect Workout Data for new workout 
+* ID: UC2
+* Description: User wants to store their workout data for a given workout
+* Actor : User working out
+* Preconditions: User has an account. 
+* Trigger: User finished working out and wants to log workout data
+* Flow:
+1. User opens app
+2. User chooses to workout reports or **workout tracking** or create account
+3. User logs into console
+4. User chooses workout
+5. User enters thier workout reps or timespan
+6. System stores workout data 
+7. System asks user if there is another workout to log
+ * Postconditions: Workout data is stored and tagged with appropraite user, workout, time/reps, timestamp
+ * Frequency of use: Whenever a workout is completed 
+
+
+# Use Case 4 - Report Individual Workout Data
+* ID: UC4
 * Description: User wants to examine their workout data for a given workout
 * Actor : User with data in system
 * Preconditions: There is data for at least one workout to be reported
@@ -50,8 +70,8 @@
  * Postconditions: User has now examined data 
  * Frequency of use: Whenever workout data observation is needed 
 
-# Use Case 4 - Report Particular Workout Data For All Users
-* ID: UC4
+# Use Case 5 - Report Particular Workout Data For All Users
+* ID: UC5
 * Description: User wants to examine the workout data for a given workout for all users
 * Actor : Anyone with access to system
 * Preconditions: There is data for at least one workout to be reported
@@ -67,8 +87,8 @@
  * Postconditions: User has now examined data 
  * Frequency of use: Whenever workout data observation is needed 
 
-# Use Case 5 - Analyze Workout Data for individual
-* ID: UC5
+# Use Case 6 - Analyze Workout Data for individual
+* ID: UC6
 * Description: User wants to analyze the workout data for a given workout for themselves
 * Actor : User with data in the system
 * Preconditions: There is data for at least one workout to be analyzed
@@ -85,8 +105,8 @@
  * Postconditions: User has now analyzed data 
  * Frequency of use: Whenever workout data analyzation is needed 
 
-# Use Case 6 - Analyze Workout Data for All Users
-* ID: UC6
+# Use Case 7 - Analyze Workout Data for All Users
+* ID: UC7
 * Description: User wants to analyze the workout data for a given workout for everyone with data in system for particular workout 
 * Actor : Anyone with access to system
 * Preconditions: There is data for at least one workout to be analyzed
@@ -102,8 +122,8 @@
  * Postconditions: User has now analyzed data 
  * Frequency of use: Whenever workout data analyzation is needed 
 
-# Use Case 7 - Users Can Track Workout Data of Thier **Group**
-* ID: UC7
+# Use Case 8 - Users Can Track Workout Data of Thier **Group**
+* ID: UC8
 * Description: User and user's friends want to track their workout data 
 * Actor : User/Users who want to track workout data together 
 * Preconditions: User has the Username of other users to track workout with 
