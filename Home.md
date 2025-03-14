@@ -17,9 +17,9 @@
   * [Non-Functional Requirement 4 : Each user must have a unique username](https://github.com/danebishop/CS690-WorkoutTracker/issues/20)
 
 * UC2: Collect Workout Data for a New Workout
+  * [Functional Requirement 1 : User Logs In ](https://github.com/danebishop/CS690-WorkoutTracker/issues/1)
 
 * UC3: Collect Workout Data for Existing Workout
-  * [Functional Requirement 1 : User Logs In ](https://github.com/danebishop/CS690-WorkoutTracker/issues/1)
   * [Functional Requirement 2 : User Chooses Workout ](https://github.com/danebishop/CS690-WorkoutTracker/issues/2)
   * [Functional Requirement 3 : Collect Exercise Time or Repetitions of Workout  ](https://github.com/danebishop/CS690-WorkoutTracker/issues/3)
   * [Functional Requirement 4 : Collect timestamp of Workout](https://github.com/danebishop/CS690-WorkoutTracker/issues/4)
