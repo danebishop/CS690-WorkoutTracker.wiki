@@ -6,7 +6,7 @@
 * Trigger: User wishes to make an account 
 * Flow:
 1. User installs and opens app
-2. User chooses to examine data or login or **create account**
+2. User chooses to workout reports or workout tracking or **create account**
 3. User enters username
 4. User enters password
 5. User reenters password
