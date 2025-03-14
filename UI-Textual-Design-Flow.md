@@ -9,7 +9,7 @@
 ### [UC2: User Collects Workout Data for a New Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> **Workout Tracking** OR Workout Reports OR Create Account
 * Workout Tracking
-* * User enters user name: Unique_User
+** User enters user name: Unique_User
   * User enters user password: Password12
   * This will happen in a loop: 
    1. Choose existing workout or a **new workout**: List of workouts in system
