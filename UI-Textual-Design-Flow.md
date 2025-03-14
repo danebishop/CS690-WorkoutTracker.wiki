@@ -14,7 +14,7 @@
   * This will happen in a loop: 
    1. Choose existing workout or a **new workout**: List of workouts in system
    2. A new workout
-    * Enter new workout Name:Running a mile
+    >  Enter new workout Name:Running a mile
     * Choose workout type: Repetitions or Timed 
     * Timed
     * Enter your time for Running a Mile(minutes,seconds): 10,24 
