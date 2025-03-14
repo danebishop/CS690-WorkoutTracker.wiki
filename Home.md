@@ -18,6 +18,8 @@
 
 * UC2: Collect Workout Data for a New Workout
   * [Functional Requirement 1 : User Logs In ](https://github.com/danebishop/CS690-WorkoutTracker/issues/1)
+  * [Functional Requirement 16 : Users Can Create New Workouts](https://github.com/danebishop/CS690-WorkoutTracker/issues/27)
+  * [Functional Requirement 4.1 : Collect Timestamp of New Workout](https://github.com/danebishop/CS690-WorkoutTracker/issues/28)
 
 * UC3: Collect Workout Data for Existing Workout
   * [Functional Requirement 2 : User Chooses Workout ](https://github.com/danebishop/CS690-WorkoutTracker/issues/2)
