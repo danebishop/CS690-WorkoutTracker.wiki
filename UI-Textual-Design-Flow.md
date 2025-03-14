@@ -37,10 +37,12 @@
 
 ### [UC4: Report Individual Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> Workout Tracking OR **Workout Reports** OR Create Account
-* Workout Tracking
-  * User enters user name: Unique_User
-  * User enters user password: Password12
+* Workout Reports
   * This will happen in a loop: 
+   * User selects either analyze reports OR **report data** OR group data
+   * User enters user name: Unique_User
+   * User enters user password: Password12
+   * This will happen in a loop: 
    * Choose **existing workout** or a new workout: List of workouts in system
    * Runnig a Mile
    * Enter your time for Running a Mile(minutes,seconds): 9,25
