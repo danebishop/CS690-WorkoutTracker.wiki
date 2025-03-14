@@ -50,52 +50,52 @@
 * Select Mode -> Workout Tracking OR **Workout Reports** OR Create Account
 * Workout Reports
   * This will happen in a loop: 
-   1. Select mode -> analyze reports OR **report data** OR group data
-   2. Select mode -> report **all data** OR their data only
-   3. Chooses a workout: List of workouts that have data in system for 
-   4. Choose -> Running a Mile
-   5. System prints out a table with all data from workout: Running a Mile 
-   6. Select to logout(END) or enter another workout(ANOTHER)
-    * END stops loop
-    * ANOTHER asks for workout or new workout
+    1. Select mode -> analyze reports OR **report data** OR group data
+    2. Select mode -> report **all data** OR their data only
+    3. Chooses a workout: List of workouts that have data in system for 
+    4. Choose -> Running a Mile
+    5. System prints out a table with all data from workout: Running a Mile 
+    6. Select to logout(END) or enter another workout(ANOTHER)
+     * END stops loop
+     * ANOTHER asks for workout or new workout
 
 ### [UC6: Analyze Workout Data for individual](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> Workout Tracking OR **Workout Reports** OR Create Account
 * Workout Reports
   * This will happen in a loop: 
-   1. Select mode -> **analyze reports** OR report data OR group data
-   2. Select mode -> analyze all data OR **their data only**
-   3. Enter user name: Unique_User
-   4. Enter user password: Password12
-   5. Chooses a workout: List of workouts that have data in system for 
-   6. System prints out a table with the mean, median, and mode for workout: Running a Mile 
-   7. Select to logout(END) or enter another workout(ANOTHER)
-    * END stops loop
-    * ANOTHER asks for workout or new workout
+    1. Select mode -> **analyze reports** OR report data OR group data
+    2. Select mode -> analyze all data OR **their data only**
+    3. Enter user name: Unique_User
+    4. Enter user password: Password12
+    5. Chooses a workout: List of workouts that have data in system for 
+    6. System prints out a table with the mean, median, and mode for workout: Running a Mile 
+    7. Select to logout(END) or enter another workout(ANOTHER)
+     * END stops loop
+     * ANOTHER asks for workout or new workout
 
 ### [UC7: Analyze Workout Data for All Users](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> Workout Tracking OR **Workout Reports** OR Create Account
 * Workout Reports
   * This will happen in a loop: 
-   1. Select mode -> analyze reports OR **report data** OR group data
-   2. Select mode -> analyze **all data** OR their data only
-   3. Chooses a workout: List of workouts that have data in system for 
-   4. System prints out a table with the mean, median, and mode for workout: Running a Mile 
-   5. Select to logout(END) or enter another workout(ANOTHER)
-    * END stops loop
-    * ANOTHER asks for workout or new workout
+    1. Select mode -> analyze reports OR **report data** OR group data
+    2. Select mode -> analyze **all data** OR their data only
+    3. Chooses a workout: List of workouts that have data in system for 
+    4. System prints out a table with the mean, median, and mode for workout: Running a Mile 
+    5. Select to logout(END) or enter another workout(ANOTHER)
+     * END stops loop
+     * ANOTHER asks for workout or new workout
 
 ### [UC8: Track Workout Data for a User Group](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> Workout Tracking OR **Workout Reports** OR Create Account
 * Workout Reports
   * This will happen in a loop: 
-   1. Select mode -> analyze reports OR report data OR **group data**
-   2. Enter user name: Unique_User
-   3. Enter password: Password12
-   4. Choose group to analyze data for: List of groups user belongs to
-   5. Chooses a workout: List of workouts that have data in system ftom at least 2 members of group
-   6. Choose -> Running a Mile
-   7. System prints out a table with the mean, median, and mode for each user in group for workout: Running a Mile 
-   8. Select to logout(END) or enter another workout(ANOTHER)
-    * END stops loop
-    * ANOTHER asks for workout or new workout
+    1. Select mode -> analyze reports OR report data OR **group data**
+    2. Enter user name: Unique_User
+    3. Enter password: Password12
+    4. Choose group to analyze data for: List of groups user belongs to
+    5. Chooses a workout: List of workouts that have data in system ftom at least 2 members of group
+    6. Choose -> Running a Mile
+    7. System prints out a table with the mean, median, and mode for each user in group for workout: Running a Mile 
+    8. Select to logout(END) or enter another workout(ANOTHER)
+     * END stops loop
+     * ANOTHER asks for workout or new workout
