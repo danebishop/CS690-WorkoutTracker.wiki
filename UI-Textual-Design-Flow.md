@@ -39,15 +39,13 @@
 * Select Mode -> Workout Tracking OR **Workout Reports** OR Create Account
 * Workout Reports
   * This will happen in a loop: 
-   1 User selects either analyze reports OR **report data** OR group data
-   2 User selects either report all data OR **their data only**
-   3 User enters user name: Unique_User
-   4 User enters user password: Password12
-   4 User chooses a workout from a list of workouts they have data recorded in system for 
-   5 Choose -> Running a Mile
-   6 
-   * Runnig a Mile
-   * Enter your time for Running a Mile(minutes,seconds): 9,25
-   * Select to logout(END) or enter another workout(ANOTHER)
+   1. User selects either analyze reports OR **report data** OR group data
+   2. User selects either report all data OR **their data only**
+   3. User enters user name: Unique_User
+   4. User enters user password: Password12
+   5. User chooses a workout from a list of workouts they have data recorded in system for 
+   6. Choose -> Running a Mile
+   7. System prints out a table with all data from user's Running a Mile 
+   8. Select to logout(END) or enter another workout(ANOTHER)
     * END stops loop
     * ANOTHER asks for workout or new workout
