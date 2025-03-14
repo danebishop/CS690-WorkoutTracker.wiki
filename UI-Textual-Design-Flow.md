@@ -28,10 +28,10 @@
   * User enters user name: Unique_User
   * User enters user password: Password12
   * This will happen in a loop: 
-   * Choose **existing workout** or a new workout: List of workouts in system
-   * Runnig a Mile
-   * Enter your time for Running a Mile(minutes,seconds): 9,25
-   * Select to logout(END) or enter another workout(ANOTHER)
+   1. Choose **existing workout** or a new workout: List of workouts in system
+   2. Runnig a Mile
+   3. Enter your time for Running a Mile(minutes,seconds): 9,25
+   4. Select to logout(END) or enter another workout(ANOTHER)
     * END stops loop
     * ANOTHER asks for workout or new workout
 
