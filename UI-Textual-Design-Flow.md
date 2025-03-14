@@ -12,8 +12,8 @@
   * User enters user name: Unique_User
   * User enters user password: Password12
   * This will happen in a loop: 
-   * Choose existing workout or a **new workout**: List of workouts in system
-   * A new workout
+   1. Choose existing workout or a **new workout**: List of workouts in system
+   2. A new workout
     * Enter new workout Name:Running a mile
     * Choose workout type: Repetitions or Timed 
     * Timed
