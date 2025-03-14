@@ -23,7 +23,7 @@
 * Trigger: User finished working out 
 * Flow:
 1. User opens app
-2. User chooses to examine data or **login** or create account
+2. User chooses to workout reports or **workout tracking** or create account
 3. User logs into console
 4. User chooses workout or enters a new one
 5. User enters workout time or reps
@@ -40,7 +40,7 @@
 * Trigger: User wants to track a specific workout
 * Flow:
 1. User opens app
-2. User chooses to **examine data** or login or create account
+2. User chooses to **workout reports** or workout tracking or create account
 3. User chooses to analyze data or **report data** or look at group data
 4. User chooses to report all data or **their data only**
 5. User logs into console
@@ -58,7 +58,7 @@
 * Trigger: User wants to examine workout data for specific workout and all users with data for that workout 
 * Flow:
 1. User opens app
-2. User chooses to **examine data** or login or create account
+2. User chooses to **workout reports** or workout tracking or create account
 3. User chooses to analyze data or **report data** or look at group data
 4. User chooses to report **all data** or their data only 
 5. User chooses workout that has data 
@@ -75,7 +75,7 @@
 * Trigger: User wants to analyze their workout data for specific workout
 * Flow:
 1. User opens app
-2. User chooses to **examine data** or login or create account
+2. User chooses to **workout reports** or workout tracking or create account
 3. User chooses to **analyze data** or report data or look at group data
 4. User chooses to look at all data or **their data only**
 5. User logs into console
@@ -93,7 +93,7 @@
 * Trigger: User wants to analyze workout data for specific workout and all users with data for that workout 
 * Flow:
 1. User opens app
-2. User chooses to **examine data** or login or create account
+2. User chooses to **workout reports** or workout tracking or create account
 3. User chooses to **analyze data** or report data or look at group data
 4. User chooses to look at **all data** or their data only
 5. User chooses workout that has data 
@@ -109,7 +109,8 @@
 * Preconditions: User has the Username of other users to track workout with 
 * Trigger: User wishes examine workout data for themselves and their friends
 * Flow:
-1. User chooses to **examine data** or login or create account
+1. User opens app
+2. User chooses to **workout reports** or workout tracking or create account
 3. User chooses to analyze data or report data or look at **group data**
 4. User Logs In 
 5. User chooses a group to look at that they are a member of (users will only see group options they have been enrolled in)
