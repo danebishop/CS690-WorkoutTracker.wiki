@@ -22,6 +22,8 @@
   * [Functional Requirement 3.1 : Collect Time or Repetitions for a New Workout](https://github.com/danebishop/CS690-WorkoutTracker/issues/29)
   * [Functional Requirement 4.1 : Collect Timestamp of New Workout](https://github.com/danebishop/CS690-WorkoutTracker/issues/28)
   * [Functional Requirement 5.1 : System will store user data after a new workout is created](https://github.com/danebishop/CS690-WorkoutTracker/issues/30)
+  * [Functional Requirement 6.1 : User Will Logout After a New Workout is Created](https://github.com/danebishop/CS690-WorkoutTracker/issues/31)
+  * [Non-Functional Requirement 3.1 : Application should accept as many different NEW workouts as user wants](https://github.com/danebishop/CS690-WorkoutTracker/issues/32)
 
 * UC3: Collect Workout Data for Existing Workout
   * [Functional Requirement 2 : User Chooses Workout ](https://github.com/danebishop/CS690-WorkoutTracker/issues/2)
