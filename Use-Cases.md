@@ -79,10 +79,9 @@
 3. User chooses to **analyze data** or report data or look at group data
 4. User chooses to look at all data or **their data only**
 5. User logs into console
-6. User chooses to **analyze data** or report data 
-7. User chooses workout that has data 
-8. System reports out mean, median and mode for particular workout
-9. System asks user if there is another workout to analyze
+6. User chooses workout that has data 
+7. System reports out mean, median and mode for particular workout
+8. System asks user if there is another workout to analyze
  * Postconditions: User has now analyzed data 
  * Frequency of use: Whenever workout data analyzation is needed 
 
