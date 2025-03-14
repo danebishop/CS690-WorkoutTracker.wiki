@@ -19,8 +19,8 @@
     5. Timed
     7. Enter your time for Running a Mile(minutes,seconds): 10,24 
     8. Select to logout(END) or enter another workout(ANOTHER)
-    * END stops loop
-    * ANOTHER asks for workout or new workout
+     * END stops loop
+     * ANOTHER asks for workout or new workout
 
 ### [UC3: User Collects Workout Data for a Existing Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> **Workout Tracking** OR Workout Reports OR Create Account
@@ -28,12 +28,12 @@
   * User enters user name: Unique_User
   * User enters user password: Password12
   * This will happen in a loop: 
-   1. Choose **existing workout** or a new workout: List of workouts in system
-   2. Runnig a Mile
-   3. Enter your time for Running a Mile(minutes,seconds): 9,25
-   4. Select to logout(END) or enter another workout(ANOTHER)
-    * END stops loop
-    * ANOTHER asks for workout or new workout
+    1. Choose **existing workout** or a new workout: List of workouts in system
+    2. Runnig a Mile
+    3. Enter your time for Running a Mile(minutes,seconds): 9,25
+    4. Select to logout(END) or enter another workout(ANOTHER)
+     * END stops loop
+     * ANOTHER asks for workout or new workout
 
 ### [UC4: Report Individual Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> Workout Tracking OR **Workout Reports** OR Create Account
