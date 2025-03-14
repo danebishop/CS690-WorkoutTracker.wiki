@@ -111,9 +111,9 @@
 * Flow:
 1. User chooses to **examine data** or login or create account
 3. User chooses to analyze data or report data or look at **group data**
-4. User chooses to group to look at that they are a memeber of (users will only see group options they have been enrolled in)
+4. User chooses a group to look at that they are a member of (users will only see group options they have been enrolled in)
 6. User chooses workout that has data for at least one member of the group
-7. System reports out mean, median and mode for particular workout and then reports the last 3 workouts from each user with data in thatworkout 
+7. System reports out mean, median and mode for particular workout and then reports the last 3 workouts from each user with data in that workout 
 8. System asks user if there is another workout to analyzee
  * Postconditions: User has now looked at data for thier group
  * Frequency of use: Whenever a new user wants to look at their group data for a given workout 
