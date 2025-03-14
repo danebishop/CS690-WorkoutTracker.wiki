@@ -19,3 +19,4 @@
 ![image](https://github.com/user-attachments/assets/90403735-3c51-40e2-919b-e735e59bfa52)
 
 ### [Use Case 7 - Track Workout Data of User's Group](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
+![image](https://github.com/user-attachments/assets/25139a78-47e6-4586-8782-933a65a3e58f)
