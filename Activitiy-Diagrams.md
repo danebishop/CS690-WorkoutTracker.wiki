@@ -18,4 +18,4 @@
 ### [Use Case 6 - Analyze Workout Data for All Users](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 ![image](https://github.com/user-attachments/assets/90403735-3c51-40e2-919b-e735e59bfa52)
 
-### [Use Case 6 - Analyze Workout Data for All Users](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
+### [Use Case 7 - Track Workout Data of User's Group](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
