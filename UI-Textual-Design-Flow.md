@@ -19,7 +19,7 @@
     5. Timed
     7. Enter your time for Running a Mile(minutes,seconds): 10,24 
     8. Select to logout(END) or enter another workout(ANOTHER)
-* * * END stops loop
+    * END stops loop
     * ANOTHER asks for workout or new workout
 
 ### [UC3: User Collects Workout Data for a Existing Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
