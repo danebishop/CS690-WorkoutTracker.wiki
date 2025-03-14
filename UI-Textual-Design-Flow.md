@@ -36,15 +36,15 @@
 * Select Mode -> Workout Tracking OR **Workout Reports** OR Create Account
 * Workout Reports
   * This will happen in a loop: 
-   1. Select mode -> analyze reports OR **report data** OR group data
-   2. Select mode -> report all data OR **their data only**
-   3. Enter user name: Unique_User
-   4. Enter user password: Password12
-   5. Chooses a workout: List of workouts that user has data in system for
-   6. System prints out a table with all data from user's Running a Mile 
-   7. Select to logout(END) or enter another workout(ANOTHER)
-    * END stops loop
-    * ANOTHER asks for workout or new workout
+    1. Select mode -> analyze reports OR **report data** OR group data
+    2. Select mode -> report all data OR **their data only**
+    3. Enter user name: Unique_User
+    4. Enter user password: Password12
+    5. Chooses a workout: List of workouts that user has data in system for
+    6. System prints out a table with all data from user's Running a Mile 
+    7. Select to logout(END) or enter another workout(ANOTHER)
+     * END stops loop
+     * ANOTHER asks for workout or new workout
 
 ### [UC5: Report Particular Workout Data for All Users](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> Workout Tracking OR **Workout Reports** OR Create Account
