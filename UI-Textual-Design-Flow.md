@@ -1,5 +1,5 @@
 ### [UC1: User Create Login](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
-* Select Mode -> Workout Tracking OR Workout Reports OR Create Account
+* Select Mode -> Workout Tracking OR Workout Reports OR **Create Account**
 * Create Account
   * Enter new user name: Unique_User
   * Enter new user password: Password12
@@ -7,12 +7,12 @@
   * Returns user to Select Mode 
 
 ### [UC2: User Collects Workout Data for a New Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
-* Select Mode -> Workout Tracking OR Workout Reports OR Create Account
+* Select Mode -> **Workout Tracking** OR Workout Reports OR Create Account
 * Workout Tracking
   * User enters user name: Unique_User
   * User enters user password: Password12
   * This will happen in a loop: 
-   * Choose workout or a new workout: List of workouts in system
+   * Choose existing workout or a **new workout**: List of workouts in system
    * A new workout
     * Enter new workout Name:Running a mile
     * Choose workout type: Repetitions or Timed 
@@ -22,5 +22,28 @@
     * END stops loop
     * ANOTHER asks for workout or new workout
 
-### [UC3: User Collects Workout Data for a New Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
+### [UC3: User Collects Workout Data for a Existing Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
+* Select Mode -> **Workout Tracking** OR Workout Reports OR Create Account
+* Workout Tracking
+  * User enters user name: Unique_User
+  * User enters user password: Password12
+  * This will happen in a loop: 
+   * Choose **existing workout** or a new workout: List of workouts in system
+   * Runnig a Mile
+   * Enter your time for Running a Mile(minutes,seconds): 9,25
+   * Select to logout(END) or enter another workout(ANOTHER)
+    * END stops loop
+    * ANOTHER asks for workout or new workout
 
+### [UC4: Report Individual Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
+* Select Mode -> Workout Tracking OR **Workout Reports** OR Create Account
+* Workout Tracking
+  * User enters user name: Unique_User
+  * User enters user password: Password12
+  * This will happen in a loop: 
+   * Choose **existing workout** or a new workout: List of workouts in system
+   * Runnig a Mile
+   * Enter your time for Running a Mile(minutes,seconds): 9,25
+   * Select to logout(END) or enter another workout(ANOTHER)
+    * END stops loop
+    * ANOTHER asks for workout or new workout
