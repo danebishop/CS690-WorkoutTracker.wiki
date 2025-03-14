@@ -14,13 +14,13 @@
   * This will happen in a loop: 
    1. Choose existing workout or a **new workout**: List of workouts in system
    2. A new workout
-    >Enter new workout Name:Running a mile
-    > Choose workout type: Repetitions or Timed 
-    > Timed
-    > Enter your time for Running a Mile(minutes,seconds): 10,24 
+    * Enter new workout Name:Running a mile
+    * Choose workout type: Repetitions or Timed 
+    * Timed
+    * Enter your time for Running a Mile(minutes,seconds): 10,24 
    3. Select to logout(END) or enter another workout(ANOTHER)
-    > END stops loop
-    > ANOTHER asks for workout or new workout
+    * END stops loop
+    * ANOTHER asks for workout or new workout
 
 ### [UC3: User Collects Workout Data for a Existing Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> **Workout Tracking** OR Workout Reports OR Create Account
