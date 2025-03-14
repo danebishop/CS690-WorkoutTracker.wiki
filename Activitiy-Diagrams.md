@@ -4,3 +4,5 @@
 
 ![image](https://github.com/user-attachments/assets/42d2ebe5-bab9-4fad-98bb-45c343bb44f7)
 
+### [Use Case 2 - Collect Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
+
