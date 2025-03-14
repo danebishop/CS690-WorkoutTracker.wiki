@@ -15,7 +15,7 @@
  * Postconditions: Username and password are stored in a .txt file for later access 
  * Frequency of use: Whenever a new user wants to create profile 
 
-# Use Case 2 - Collect Workout Data for new workout 
+# Use Case 2 - Collect Workout Data for New Workout 
 * ID: UC2
 * Description: User wants to store their workout data for a given workout
 * Actor : User working out
