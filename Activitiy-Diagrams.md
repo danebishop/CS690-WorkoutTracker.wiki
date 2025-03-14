@@ -6,3 +6,6 @@
 
 ### [Use Case 2 - Collect Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 
+![image](https://github.com/user-attachments/assets/c4869597-a701-4dab-84fc-f55af3374b08)
+
+### [Use Case 3 - Report Individual Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
