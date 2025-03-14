@@ -13,7 +13,7 @@
 ![image](https://github.com/user-attachments/assets/3c678228-c3e3-42f8-a75f-1314ce707c47)
 
 ### [Use Case 5 - Analyze Workout Data for Individual](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
-![image](https://github.com/user-attachments/assets/139a4daa-edc8-4920-ab74-526e7b9b1f9e)
+![image](https://github.com/user-attachments/assets/36445cd6-7599-4566-a224-f233c7c46519)
 
 ### [Use Case 6 - Analyze Workout Data for All Users](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 ![image](https://github.com/user-attachments/assets/fb06e86a-9653-4669-9500-942479f9e6bf)
