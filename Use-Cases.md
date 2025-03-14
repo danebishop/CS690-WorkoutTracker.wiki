@@ -34,7 +34,7 @@
  * Postconditions: Workout data is stored and tagged with appropraite user, workout, time/reps, timestamp
  * Frequency of use: Whenever a workout is completed 
 
-# Use Case 3 - Collect Workout Data for new workout 
+# Use Case 3 - Collect Workout Data for Existing Workout 
 * ID: UC2
 * Description: User wants to store their workout data for a given workout
 * Actor : User working out
