@@ -1,7 +1,6 @@
 
 ### Class Diagram
 
-![image](https://github.com/user-attachments/assets/6575888d-8684-4f09-8773-fb3273e43f33)
-
+![image](https://github.com/user-attachments/assets/333162a4-137f-454b-af0e-784c1019f1b8)
 
 
