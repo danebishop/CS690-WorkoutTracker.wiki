@@ -10,7 +10,7 @@
 ![image](https://github.com/user-attachments/assets/3910eef7-ad17-4c69-a1d3-b8cfd47cf14b)
 
 ### [Use Case 4 - Report Particular Workout Data for All Users](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
-![image](https://github.com/user-attachments/assets/51423595-6a89-4ce6-8f4b-0391b5e45a05)
+![image](https://github.com/user-attachments/assets/3c678228-c3e3-42f8-a75f-1314ce707c47)
 
 ### [Use Case 5 - Analyze Workout Data for Individual](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 ![image](https://github.com/user-attachments/assets/139a4daa-edc8-4920-ab74-526e7b9b1f9e)
