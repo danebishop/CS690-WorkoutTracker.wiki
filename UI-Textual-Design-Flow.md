@@ -13,9 +13,8 @@ This will be a console application and I will be using [Spectre Console](https:/
   * Enter user name: **Prompt user for username**
   * Enter user password: **Prompt user for password**
 * This will happen in a loop:
-  * Select Mode -> **Workout Tracking** OR Workout Reports OR Create Account
-
-   * This will happen in a loop: 
+* * Select Mode -> **Workout Tracking** OR Workout Reports OR Logout
+* This will happen in a loop: 
     1. Select mode -> workout or a **new workout**: List of workouts in system
     2. Enter new workout Name:Running a mile
     3. Choose workout type: Repetitions or Timed 
