@@ -19,9 +19,7 @@ This will be a console application and I will be using [Spectre Console](https:/
     1. Enter new workout Name: **Running a mile**
     2. Choose workout type: Repetitions or **Timed**
     3. Enter your time for **Running a Mile(minutes,seconds)**: 10,24 
-    4. Select to enter another workout(ANOTHER) or back to main menu(MAIN):
-     * ANOTHER asks for workout or new workout
-     * MAIN returns user to main menu
+    4. Select mode -> enter another workout or back to main menu
 * * Select Mode -> Workout Tracking OR Workout Reports OR **Logout**
 
 ### [UC3: User Collects Workout Data for a Existing Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
