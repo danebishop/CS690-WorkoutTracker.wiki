@@ -6,7 +6,7 @@
 * Trigger: User wishes to make an account 
 * Flow:
 1. User installs and opens app
-2. User chooses to workout reports or workout tracking or **create account**
+2. User chooses to Login or **Create Account**
 3. User enters username
 4. User enters password
 5. User reenters password
@@ -23,14 +23,16 @@
 * Trigger: User finished working out and wants to log a new workout 
 * Flow:
 1. User opens app
-2. User chooses to workout reports or **workout tracking** or create account
+2. User chooses to **Login** or Create Account
 3. User logs into console
-4. User chooses new workout
-5. User enters a new workout name
-6. User chooses to record repetitions or a timespan
-7. User enters thier workout reps or timespan
-8. System stores workout data 
-9. System asks user if there is another workout to log
+4. User chooses workout reports or **workout tracking** or logout 
+5. User chooses new workout
+6. User enters a new workout name
+7. User chooses to record repetitions or a timespan
+8. User enters thier workout reps or timespan
+9. System stores workout data 
+10. User chooses to log another workout or **back to main menu**
+11. User chooses workout reports or workout tracking or **logout**
  * Postconditions: Workout data is stored and tagged with appropraite user, workout, time/reps, timestamp
  * Frequency of use: Whenever a workout is completed 
 
@@ -42,12 +44,14 @@
 * Trigger: User finished working out and wants to log workout data
 * Flow:
 1. User opens app
-2. User chooses to workout reports or **workout tracking** or create account
+2. User chooses to **Login** or Create Account
 3. User logs into console
+4. User chooses workout reports or **workout tracking** or logout 
 4. User chooses workout
 5. User enters thier workout reps or timespan
 6. System stores workout data 
-7. System asks user if there is another workout to log
+10. User chooses to log another workout or **back to main menu**
+11. User chooses workout reports or workout tracking or **logout**
  * Postconditions: Workout data is stored and tagged with appropraite user, workout, time/reps, timestamp
  * Frequency of use: Whenever a workout is completed 
 
