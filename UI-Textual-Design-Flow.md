@@ -3,16 +3,16 @@ This will be a console application and I will be using [Spectre Console](https:/
 ### [UC1: User Create Login](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> Workout Tracking OR Workout Reports OR **Create Account**
 * Create Account
-  * Enter new user name: Unique_User
-  * Enter new user password: Password12
+  * Enter new user name: **Prompt user for username**
+  * Enter new user password: **Prompt user for password**
   * Reenter password: Password12
   * Returns user to Select Mode 
 
 ### [UC2: User Collects Workout Data for a New Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> **Workout Tracking** OR Workout Reports OR Create Account
 * Workout Tracking
-  * Enter user name: Unique_User
-  * Enter user password: Password12
+  * Enter user name: **Prompt user for username**
+  * Enter user password: **Prompt user for password**
   * This will happen in a loop: 
     1. Select mode -> workout or a **new workout**: List of workouts in system
     2. Enter new workout Name:Running a mile
@@ -25,8 +25,8 @@ This will be a console application and I will be using [Spectre Console](https:/
 ### [UC3: User Collects Workout Data for a Existing Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 * Select Mode -> **Workout Tracking** OR Workout Reports OR Create Account
 * Workout Tracking
-  * Enter user name: Unique_User
-  * Enter user password: Password12
+  * Enter user name: **Prompt user for username**
+  * Enter user password: **Prompt user for password**
   * This will happen in a loop: 
     1. Select -> **existing workout** or a new workout: List of workouts in system
     2. Enter your time for Running a Mile(minutes,seconds): 9,25
@@ -40,8 +40,8 @@ This will be a console application and I will be using [Spectre Console](https:/
   * This will happen in a loop: 
     1. Select mode -> analyze reports OR **report data** OR group data
     2. Select mode -> report all data OR **their data only**
-    3. Enter user name: Unique_User
-    4. Enter user password: Password12
+    3. Enter user name: **Prompt user for username**
+    4. Enter user password: **Prompt user for password**
     5. Chooses a workout: List of workouts that user has data in system for
     6. System prints out a table with all data from user's Running a Mile 
     7. Select to logout(END) or enter another workout(ANOTHER)
@@ -67,8 +67,8 @@ This will be a console application and I will be using [Spectre Console](https:/
   * This will happen in a loop: 
     1. Select mode -> **analyze reports** OR report data OR group data
     2. Select mode -> analyze all data OR **their data only**
-    3. Enter user name: Unique_User
-    4. Enter user password: Password12
+    3. Enter user name: **Prompt user for username**
+    4. Enter user password: **Prompt user for password**
     5. Chooses a workout: List of workouts that have data in system for 
     6. System prints out a table with the mean, median, and mode for workout: Running a Mile 
     7. Select to logout(END) or enter another workout(ANOTHER)
@@ -92,8 +92,8 @@ This will be a console application and I will be using [Spectre Console](https:/
 * Workout Reports
   * This will happen in a loop: 
     1. Select mode -> analyze reports OR report data OR **group data**
-    2. Enter user name: Unique_User
-    3. Enter password: Password12
+    2. Enter user name: **Prompt user for username**
+    3. Enter password: **Prompt user for password**
     4. Choose group to analyze data for: List of groups user belongs to
     5. Chooses a workout: List of workouts that have data in system ftom at least 2 members of group
     6. Choose -> Running a Mile
