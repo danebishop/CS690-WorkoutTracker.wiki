@@ -1,17 +1,22 @@
 **MOre information to come shortly**
 
-### Use Case 1 - User Create a Login
+
+### [Use Case 1 - User Create a Login](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 ![image](https://github.com/user-attachments/assets/e0eca9b9-d10e-4ae6-9b5a-dc22ce6b8a75)
 
-
-### Use Case 2 - Collect Workout Data for a New Workout
+### [Use Case 2 - Collect Workout Data for a New Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 ![image](https://github.com/user-attachments/assets/9806d946-c0f5-49a0-8866-d864bdd757a1)
 
-### [Use Case 3 - Collect Workout Data Existing Workout]![image](https://github.com/user-attachments/assets/f49ca7eb-285b-4e04-b816-5f872582d5ad)
 
-### [Use Case 4 - Report Individual Workout Data]![image]![image](https://github.com/user-attachments/assets/f38498eb-48b9-47e7-b41d-184215e37059)
+### [Use Case 3 - Collect Workout Data Existing Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
+![image](https://github.com/user-attachments/assets/f49ca7eb-285b-4e04-b816-5f872582d5ad)
 
-### [Use Case 5 - Report Particular Workout Data for All Users]![image](https://github.com/user-attachments/assets/e22fe9eb-1556-4739-9c79-ffea78450cf3)
+### [Use Case 4 - Report Individual Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
+![image](https://github.com/user-attachments/assets/f38498eb-48b9-47e7-b41d-184215e37059)
+
+### [Use Case 5 - Report Particular Workout Data for All Users](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
+
+![image](https://github.com/user-attachments/assets/e22fe9eb-1556-4739-9c79-ffea78450cf3)
 
 ### [Use Case 6 - Analyze Workout Data for Individual](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 ![image](https://github.com/user-attachments/assets/36445cd6-7599-4566-a224-f233c7c46519)
