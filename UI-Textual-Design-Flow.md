@@ -1,19 +1,21 @@
 This will be a console application and I will be using [Spectre Console](https://spectreconsole.net/) to improve asethetics. 
 
 ### [UC1: User Create Login](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
-* Select Mode -> Workout Tracking OR Workout Reports OR **Create Account**
+* Select Mode -> Login OR **Create Account**
 * Create Account
   * Enter new user name: **Prompt user for username**
   * Enter new user password: **Prompt user for password**
-  * Reenter password: Password12
+  * Reenter password: **Prompt user for password**
   * Returns user to Select Mode 
 
 ### [UC2: User Collects Workout Data for a New Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
-* Select Mode -> **Workout Tracking** OR Workout Reports OR Create Account
-* Workout Tracking
+* Select Mode -> **Login** OR Create Account
   * Enter user name: **Prompt user for username**
   * Enter user password: **Prompt user for password**
-  * This will happen in a loop: 
+* This will happen in a loop:
+  * Select Mode -> **Workout Tracking** OR Workout Reports OR Create Account
+
+   * This will happen in a loop: 
     1. Select mode -> workout or a **new workout**: List of workouts in system
     2. Enter new workout Name:Running a mile
     3. Choose workout type: Repetitions or Timed 
