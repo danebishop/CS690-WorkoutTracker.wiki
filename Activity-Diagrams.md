@@ -1,10 +1,11 @@
 **MOre information to come shortly**
 
-### [Use Case 1 - User Create a Login]
+### Use Case 1 - User Create a Login
 ![image](https://github.com/user-attachments/assets/e0eca9b9-d10e-4ae6-9b5a-dc22ce6b8a75)
 
 
-### [Use Case 2 - Collect Workout Data for a New Workout]![image](https://github.com/user-attachments/assets/9806d946-c0f5-49a0-8866-d864bdd757a1)
+### Use Case 2 - Collect Workout Data for a New Workout
+![image](https://github.com/user-attachments/assets/9806d946-c0f5-49a0-8866-d864bdd757a1)
 
 ### [Use Case 3 - Collect Workout Data Existing Workout]![image](https://github.com/user-attachments/assets/f49ca7eb-285b-4e04-b816-5f872582d5ad)
 
