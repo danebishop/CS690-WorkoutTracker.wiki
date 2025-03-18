@@ -64,13 +64,15 @@
 * Trigger: User wants to track a specific workout
 * Flow:
 1. User opens app
-2. User chooses to **workout reports** or workout tracking or create account
-3. User chooses to analyze data or **report data** or look at group data
-4. User chooses to report all data or **their data only**
-5. User logs into console
-6. User chooses workout that has data for them
-7. System reports out all data for particular workout with timestamps and minutes / reps
-8. System asks user if there is another workout to report
+2. User chooses to **Login** or Create Account
+3. User logs into console
+4. User chooses **workout reports** or workout tracking or logout 
+5. User chooses to analyze data or **report data** or look at group data
+6. User chooses to report all data or **their data only**
+7. User chooses workout that has data for them
+8. System reports out all data for particular workout with timestamps and minutes / reps
+9. User chooses to report another workout or **back to main menu**
+10. User chooses workout reports or workout tracking or **logout**
  * Postconditions: User has now examined data 
  * Frequency of use: Whenever workout data observation is needed 
 
@@ -82,12 +84,15 @@
 * Trigger: User wants to examine workout data for specific workout and all users with data for that workout 
 * Flow:
 1. User opens app
-2. User chooses to **workout reports** or workout tracking or create account
-3. User chooses to analyze data or **report data** or look at group data
-4. User chooses to report **all data** or their data only 
-5. User chooses workout that has data 
-6. System reports out all data for particular workout with timestamps and minutes / reps (names not included)
-7. System asks user if there is another workout to report
+2. User chooses to **Login** or Create Account
+3. User logs into console
+4. User chooses **workout reports** or workout tracking or logout 
+5. User chooses to analyze data or **report data** or look at group data
+6. User chooses to report **all data** or their data only 
+7. User chooses workout that has data 
+8. System reports out all data for particular workout with timestamps and minutes / reps (names not included)
+9. User chooses to report another workout or **back to main menu**
+10. User chooses workout reports or workout tracking or **logout**
  * Postconditions: User has now examined data 
  * Frequency of use: Whenever workout data observation is needed 
 
@@ -99,13 +104,15 @@
 * Trigger: User wants to analyze their workout data for specific workout
 * Flow:
 1. User opens app
-2. User chooses to **workout reports** or workout tracking or create account
-3. User chooses to **analyze data** or report data or look at group data
-4. User chooses to look at all data or **their data only**
-5. User logs into console
-6. User chooses workout that has data 
-7. System reports out mean, median and mode for particular workout
-8. System asks user if there is another workout to analyze
+2. User chooses to **Login** or Create Account
+3. User logs into console
+4. User chooses **workout reports** or workout tracking or logout 
+5. User chooses to **analyze data** or report data or look at group data
+6. User chooses to look at all data or **their data only**
+7. User chooses workout that has data 
+8. System reports out mean, median and mode for particular workout
+9. User chooses to analyze another workout or **back to main menu**
+10. User chooses workout reports or workout tracking or **logout**
  * Postconditions: User has now analyzed data 
  * Frequency of use: Whenever workout data analyzation is needed 
 
@@ -117,12 +124,15 @@
 * Trigger: User wants to analyze workout data for specific workout and all users with data for that workout 
 * Flow:
 1. User opens app
-2. User chooses to **workout reports** or workout tracking or create account
-3. User chooses to **analyze data** or report data or look at group data
-4. User chooses to look at **all data** or their data only
-5. User chooses workout that has data 
-6. System reports out mean, median and mode for particular workout
-7. System asks user if there is another workout to analyze
+2. User chooses to **Login** or Create Account
+3. User logs into console
+4. User chooses **workout reports** or workout tracking or logout 
+5. User chooses to **analyze data** or report data or look at group data
+6. User chooses to look at **all data** or their data only
+7. User chooses workout that has data 
+8. System reports out mean, median and mode for particular workout
+9. User chooses to analyze another workout or **back to main menu**
+10. User chooses workout reports or workout tracking or **logout**
  * Postconditions: User has now analyzed data 
  * Frequency of use: Whenever workout data analyzation is needed 
 
@@ -134,12 +144,14 @@
 * Trigger: User wishes examine workout data for themselves and their friends
 * Flow:
 1. User opens app
-2. User chooses to **workout reports** or workout tracking or create account
-3. User chooses to analyze data or report data or look at **group data**
-4. User Logs In 
-5. User chooses a group to look at that they are a member of (users will only see group options they have been enrolled in)
-6. User chooses workout from a list that shows workouts with data from at least 2 members
-7. System reports out mean, median and mode for particular workout and then reports the last 3 workouts from each user with data in that workout 
-8. System asks user if there is another workout to analyzee
+2. User chooses to **Login** or Create Account
+3. User logs into console
+4. User chooses **workout reports** or workout tracking or logout 
+5. User chooses to analyze data or report data or look at **group data**
+6. User chooses a group to look at that they are a member of (users will only see group options they have been enrolled in)
+7. User chooses workout from a list that shows workouts with data from at least 2 members
+8. System reports out mean, median and mode for particular workout and then reports the last 3 workouts from each user with data in that workout 
+9. User chooses to analyze another workout or **back to main menu**
+10. User chooses workout reports or workout tracking or **logout**
  * Postconditions: User has now looked at data for thier group
  * Frequency of use: Whenever a new user wants to look at their group data for a given workout 
