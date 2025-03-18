@@ -6,8 +6,7 @@
 
 ### [Use Case 2 - Collect Workout Data for a New Workout]![image](https://github.com/user-attachments/assets/9806d946-c0f5-49a0-8866-d864bdd757a1)
 
-### [Use Case 3 - Collect Workout Data Existing Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
-![image](https://github.com/user-attachments/assets/149d4686-07fa-4a12-b0b8-2e4133016145)
+### [Use Case 3 - Collect Workout Data Existing Workout]![image](https://github.com/user-attachments/assets/f49ca7eb-285b-4e04-b816-5f872582d5ad)
 
 ### [Use Case 4 - Report Individual Workout Data](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 ![image](https://github.com/user-attachments/assets/3910eef7-ad17-4c69-a1d3-b8cfd47cf14b)
