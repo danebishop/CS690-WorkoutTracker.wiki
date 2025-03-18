@@ -1,7 +1,8 @@
 **MOre information to come shortly**
 
-### [Use Case 1 - User Create a Login](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
-![image](https://github.com/user-attachments/assets/42d2ebe5-bab9-4fad-98bb-45c343bb44f7)
+### [Use Case 1 - User Create a Login]
+![image](https://github.com/user-attachments/assets/e0eca9b9-d10e-4ae6-9b5a-dc22ce6b8a75)
+
 
 ### [Use Case 2 - Collect Workout Data for a New Workout](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Use-Cases)
 ![image](https://github.com/user-attachments/assets/44a41690-6265-4b25-8da1-25ac7ef744b8)
