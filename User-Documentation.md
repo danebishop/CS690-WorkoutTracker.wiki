@@ -20,5 +20,13 @@ Once you start up the application, you will be prompted to login or create a new
 ![image](https://github.com/user-attachments/assets/b6c3da99-3c98-45af-8f09-0cfb087f7377)
 
 2. If your workout is not listed, choose new workout and enter the name followed by the time or repetitions
+
 ![image](https://github.com/user-attachments/assets/f3b65fb4-5d4f-4656-8609-d63731e6487e)
+
+3. If your workout is present, select it and the enter the time or repetitions
+
+![image](https://github.com/user-attachments/assets/cdd468cc-ed1e-4f3f-a59e-dac3a36ad113)
+
+
+
 
