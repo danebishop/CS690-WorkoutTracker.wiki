@@ -12,7 +12,7 @@
 2. Navigate to the directory in which you placed the application in prior step
 3. Enter the following command to run the application `dotnet WorkoutTracker.dll`
 
-## Version 1 Capanilities
+## Version 1 Capabilities
 1. Create a user account 
 2. Create new workouts to track 
 3. Log new data for an existing workout
