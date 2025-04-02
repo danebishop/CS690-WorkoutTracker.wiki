@@ -39,6 +39,9 @@ Once you start up the application, you will be prompted to login or create a new
 
 ![image](https://github.com/user-attachments/assets/10d02c60-d0a9-43e8-9727-797ee5aa5c04)
 
-  *
-  *
+  * A list of all workouts with data stored in system will be displayed, choose the workout you would like to examine
+
+![image](https://github.com/user-attachments/assets/2434a8c2-ca3a-4b62-95e7-9ce7eba4b68c)
+
+  * A table will populate with data for the chosen workout for all users (with their personal info redacted) 
 
