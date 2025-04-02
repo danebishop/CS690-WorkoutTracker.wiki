@@ -1,4 +1,5 @@
-## Link to come - will link you to current version in downloadable zip file
+# Running the application 
+Full instructions for downloading and running the application can be found here [Deployment Documentation ](https://github.com/danebishop/CS690-WorkoutTracker/wiki/Deployment-Documentation)
 
 # Usage 
  * There will be two options (Login OR **Create Account**) 
