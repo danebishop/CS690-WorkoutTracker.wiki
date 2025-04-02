@@ -1,4 +1,4 @@
-### How to use this application. 
+#  How to use this application. 
 
 ## Download Latest Executable release
 * Go to latest release 
