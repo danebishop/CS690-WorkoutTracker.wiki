@@ -6,6 +6,9 @@ Full instructions for downloading and running the application can be found here 
 
 # Using the Application 
 ## Log into the application (Login OR **Create Account**) 
-   * First time users will need to create account first (make sure to save your login and password somewhere safe) 
- * Once you have an account, you can **Login**
+Once you start up the application, you will be prompted to login or create a new account
+1. If it is your first time using the application, you must create account first (make sure to save your login and password somewhere safe) 
+2. If you have logged in before and have an account, login to the applicaiton using you username and password
+![image](https://github.com/user-attachments/assets/cd644dc8-583f-49a9-84c9-f2108640c50a)
+
    * Once logged in, you have three options 
