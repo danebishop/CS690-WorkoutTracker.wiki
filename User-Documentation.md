@@ -45,3 +45,8 @@ Once you start up the application, you will be prompted to login or create a new
 ![image](https://github.com/user-attachments/assets/2434a8c2-ca3a-4b62-95e7-9ce7eba4b68c)
 
 
+# At this time, the rest of the fucntionality is not present. More functionality will come with Version 2.0.0
+
+
+
+
