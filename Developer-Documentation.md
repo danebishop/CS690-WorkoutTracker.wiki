@@ -2,6 +2,8 @@
 
 This is guide for the various requirements, development processes, and project environments for future users to be able to effeciently build, update and maintain the WorkoutTracker project.
 
+***
+
 # Tools 
 
 * .NET SDK
