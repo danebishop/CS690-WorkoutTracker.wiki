@@ -35,7 +35,10 @@ Once you start up the application, you will be prompted to login or create a new
 
 ![image](https://github.com/user-attachments/assets/d49af098-4cd2-4a14-a2ce-d9041f626714)
 
-  *  
+  * Report All Data - this will report all the data in the system for the given workout
+
+![image](https://github.com/user-attachments/assets/10d02c60-d0a9-43e8-9727-797ee5aa5c04)
+
   *
   *
 
