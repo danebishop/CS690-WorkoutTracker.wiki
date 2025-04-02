@@ -1,4 +1,4 @@
-This page is written to allow a person with basic understanding of command line programming to be able to run and maintain the Workout Tracking Application. 
+### How to use this application. 
 
 ## Download Latest Executable release
 * Go to latest release 
