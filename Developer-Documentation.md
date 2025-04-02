@@ -23,4 +23,9 @@ To clone the repo to your local machine, run the following command:
 `git clone https://github.com/danebishop/CS690-WorkoutTracker.git`
 
 # Testing the Project
-* Run the 
+* To run the test on your local machine
+* * Navigate to your local directory that contains the solution 
+`cd CS690-WorkoutTracker/WorkoutTracker/WorkoutTracker.Tests`
+* * Once in the .Tests directory, run the following command
+`dotnet test`
+* * This will execute all test files in the test folder
