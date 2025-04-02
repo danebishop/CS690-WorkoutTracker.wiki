@@ -13,4 +13,5 @@ Once you start up the application, you will be prompted to login or create a new
 
 ## Mode Selection: 
 1. There are 4 options once you login
+
 ![image](https://github.com/user-attachments/assets/6b36125b-5d17-4657-8a93-db869e396099)
