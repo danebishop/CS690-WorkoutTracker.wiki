@@ -11,7 +11,7 @@ Once you start up the application, you will be prompted to login or create a new
 2. If you have logged in before and have an account, login to the applicaiton using you username and password
 ![image](https://github.com/user-attachments/assets/cd644dc8-583f-49a9-84c9-f2108640c50a)
 
-## Mode Selection: 
+## Mode Selection: Workout Tracking, 
 1. There are 4 options once you login
 
 ![image](https://github.com/user-attachments/assets/6b36125b-5d17-4657-8a93-db869e396099)
