@@ -14,7 +14,7 @@ Once you start up the application, you will be prompted to login or create a new
 ## Mode Selection: Workout Tracking, Workout Reports, Join Group or Logout
 ![image](https://github.com/user-attachments/assets/6b36125b-5d17-4657-8a93-db869e396099)
 
-### Workout Tracking Existing Workout or New Workout
+### Workout Tracking - 2 options - Existing Workout or New Workout
 1. Choose an existing workout or choose to enter in the name for a new workout 
 
 ![image](https://github.com/user-attachments/assets/b6c3da99-3c98-45af-8f09-0cfb087f7377)
@@ -31,7 +31,8 @@ Once you start up the application, you will be prompted to login or create a new
 
 ![image](https://github.com/user-attachments/assets/affc6f2f-c9db-4a8f-ac2f-ea0a0300e8e2)
 
-1. If you would like a report of workouts, select Workout Reports
-
-
+* Report Data - To get a list of all data for a given workout 
+  *  
+  *
+  *
 
