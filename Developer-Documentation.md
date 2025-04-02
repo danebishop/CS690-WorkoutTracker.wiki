@@ -15,3 +15,11 @@ Versioning platform used to store, clone, update, and manage the code through it
 * xUnit
 Testing framework used to automate, write, run and evaluate the project based on tests created. 
 
+# Project Set Up
+
+## Clone the repository 
+To clone the repo to your local machine, run the following command:
+`git clone https://github.com/danebishop/CS690-WorkoutTracker.git`
+
+# Testing the Project
+* Run the 
