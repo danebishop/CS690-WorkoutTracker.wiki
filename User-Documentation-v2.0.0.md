@@ -77,14 +77,14 @@ Once you start up the application, you will be prompted to login or create a new
 
 ## Analyze Your Data Only - this will analyze all the data for current user only for the given workout
 
-![image](https://github.com/user-attachments/assets/3995eb71-b6e4-4f12-bb97-ad1169ab8073)
+![image](https://github.com/user-attachments/assets/4702660e-52b7-4663-af09-e3fe7db7f713)
 
-  * A list of all workouts with data in system will be displayed, choose the workout you would like to examine
+  * A list of all workouts with data in system for user will be displayed, choose the workout you would like to examine
 
-![image](https://github.com/user-attachments/assets/fc10954f-15bc-4075-a55f-499537570a18)
+![image](https://github.com/user-attachments/assets/fa23f4d5-b846-4d56-8498-324dffc82abe)
 
   * A table will populate with the Max, Min, Mean, Median and Number of Times the workout was logged in system
 
-![image](https://github.com/user-attachments/assets/c8353429-6a8e-4644-8236-57fe44e5212b)
+![image](https://github.com/user-attachments/assets/007e17ae-4b43-4987-bdfb-3bf4c7b46111)
 
 
