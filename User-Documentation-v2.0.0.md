@@ -109,5 +109,12 @@ Once you start up the application, you will be prompted to login or create a new
 ![image](https://github.com/user-attachments/assets/3fd21ce0-4406-4bf3-859d-1431fed03706)
 
 ## Analyze Group Data - This option will create a table the group for a given workout 
+  * A list of workouts will show up to choose from (there must be data for at least 2 workouts of a given type for it to show up on list)
+
+![image](https://github.com/user-attachments/assets/52d88b05-4d24-4115-ae17-f09e8dcc1527)
+
+  * Two tables will populate with data from chosen workout 
+
+![image](https://github.com/user-attachments/assets/bd2ae32d-c454-4471-94de-d46d6c8c82d0)
 
 
