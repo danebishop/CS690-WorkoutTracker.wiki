@@ -49,3 +49,7 @@ Once you start up the application, you will be prompted to login or create a new
 
 ## Report Your Data Only - this will only report your data for a given workout
 
+![image](https://github.com/user-attachments/assets/fe69e311-a95f-47d9-8d88-923bf10da70d)
+
+  * A
+
