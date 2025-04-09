@@ -27,6 +27,8 @@ Once you start up the application, you will be prompted to login or create a new
 
 ![image](https://github.com/user-attachments/assets/cdd468cc-ed1e-4f3f-a59e-dac3a36ad113)
 
+***
+
 # Workout Reports - 4 options - Report Data, Analyze Reports, Group Data, Logout
 
 # Option 1 - Report Data - To get a list of all data for a given workout 
