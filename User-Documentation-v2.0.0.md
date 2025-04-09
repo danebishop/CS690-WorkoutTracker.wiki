@@ -52,6 +52,9 @@ Once you start up the application, you will be prompted to login or create a new
 ![image](https://github.com/user-attachments/assets/6b852213-a68e-4e22-a7d6-3a0e3bed3eff)
 
   * A list of all the workouts you have stored data for will be displayed, choose the workout you would like to examine
+
+![image](https://github.com/user-attachments/assets/641c91d9-0b88-4dc0-bbf1-702ad3c4bb78)
+
   * A table will populate with your data for the chosen workout 
 
 ![image](https://github.com/user-attachments/assets/70ac951f-1637-4393-bf33-4b98c19e8811)
