@@ -118,3 +118,12 @@ Once you start up the application, you will be prompted to login or create a new
 ![image](https://github.com/user-attachments/assets/bd2ae32d-c454-4471-94de-d46d6c8c82d0)
 
 
+# Join Group
+
+![image](https://github.com/user-attachments/assets/6d542aeb-e24c-4ee0-a5f5-ff6f35e11a3f)
+
+  * After login, you can choose to join a group
+
+![image](https://github.com/user-attachments/assets/15af1efd-7b16-45d4-bea5-e12086ea1930)
+
+  * You may choose an existing group or a new group
