@@ -59,6 +59,8 @@ Once you start up the application, you will be prompted to login or create a new
 
 ![image](https://github.com/user-attachments/assets/70ac951f-1637-4393-bf33-4b98c19e8811)
 
+# Option 2 - Analyze Data - To get a list of all data for a given workout 
 
+![image](https://github.com/user-attachments/assets/8f1fdef1-855e-44af-90d1-173f096b1862)
 
-
+## Analyze All Data - this will analyze all the data for all users in the system for the given workout
