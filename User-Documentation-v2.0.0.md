@@ -91,4 +91,23 @@ Once you start up the application, you will be prompted to login or create a new
 
 ![image](https://github.com/user-attachments/assets/28190a39-7c36-4bad-a96a-81376148ebc0)
 
+  * Once you choose Group Data, a list of all the groups you belong to will populate 
+  
+![image](https://github.com/user-attachments/assets/78d12fce-ce71-4254-bcb9-bd0071c1500c)
+ 
+  * When you choose your group, it will list all group members
+
+![image](https://github.com/user-attachments/assets/c5cc35a3-5b29-458f-9b8b-a7fc534ac8e6)
+
+## Report Group Data - This option will create a table the group for a given workout 
+  * A list of workouts will show up to choose from (there must be data for at least 2 workouts of a given type for it to show up on list)
+
+![image](https://github.com/user-attachments/assets/07952849-a383-4b29-84fd-68c261227928)
+
+  * A table will display showing each group members workouts of chosen type along with associated information
+
+![image](https://github.com/user-attachments/assets/3fd21ce0-4406-4bf3-859d-1431fed03706)
+
+## Analyze Group Data - This option will create a table the group for a given workout 
+
 
