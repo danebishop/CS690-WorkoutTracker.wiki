@@ -29,11 +29,11 @@ Once you start up the application, you will be prompted to login or create a new
 
 # Workout Reports - 4 options - Report Data, Analyze Reports, Group Data, Logout
 
-## Option 1 - Report Data - To get a list of all data for a given workout 
+# Option 1 - Report Data - To get a list of all data for a given workout 
 
 ![image](https://github.com/user-attachments/assets/affc6f2f-c9db-4a8f-ac2f-ea0a0300e8e2)
 
-# Report All Data - this will report all the data for all users in the system for the given workout
+## Report All Data - this will report all the data for all users in the system for the given workout
 
 ![image](https://github.com/user-attachments/assets/d49af098-4cd2-4a14-a2ce-d9041f626714)
 
@@ -45,5 +45,5 @@ Once you start up the application, you will be prompted to login or create a new
 
 ![image](https://github.com/user-attachments/assets/2434a8c2-ca3a-4b62-95e7-9ce7eba4b68c)
 
-# Report Your Data Only - this will only report your data for a given workout
+## Report Your Data Only - this will only report your data for a given workout
 
