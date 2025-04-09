@@ -87,4 +87,8 @@ Once you start up the application, you will be prompted to login or create a new
 
 ![image](https://github.com/user-attachments/assets/007e17ae-4b43-4987-bdfb-3bf4c7b46111)
 
+# Option 3 - Group Data - To get a list of all data for a given workout for a group you are a member of 
+
+![image](https://github.com/user-attachments/assets/28190a39-7c36-4bad-a96a-81376148ebc0)
+
 
