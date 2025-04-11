@@ -35,15 +35,26 @@ To clone the repo to your local machine, run the following command:
 
 
 # Development Practices Used
-1. Branching 
+## 1. Branching 
   * A new branch was created for any changes, there by protecting the main branch for use by other developers
   * Naming convention for merge of branches - featureaddedoraltered/ or bugfix/.
-2. Commits and Pushing 
+## 2. Commits and Pushing 
   * Ensure you have tested all changes before attempting to commit / push
   * Ensure that when you commit your changes you enclude a descriptive message explaining what changes have been made
   * Ensure you push your changes to remote repo (git): `git push origin`
-3. Create Pull Request
+## 3. Create Pull Request
   * Ensure descripton of changes, issues fixed, or features added 
   * Ensure changes are tested and passed in repo
   * Then pull branch back to main on GitHub
-4. 
+## 4. Merge after Review
+  * Push changes if needed, ensure auto test passed
+  * Merge pull request and delete branch if neccesary 
+## 5. Create a Release
+  * Build a release while in dev envrionment `dotnet publish`
+  * Navigate to dotnet publish `cd WorkoutTrackerTracker/bin/Release/net8.0` 
+  * Zip release into executable able to be dissemenated `zip -r WorkoutTracker.zip`
+## 6. Create a Release on Github
+  * Navigate to [release](https://github.com/danebishop/CS690-WorkoutTracker/releases) 
+  * Attach zip file to release
+  * Tag release with current version number (e.g. v1.0.0)
+  * Add notes to release detailing any changes, updates, etc. 
