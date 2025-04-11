@@ -12,9 +12,15 @@ This is guide for the various requirements, development processes, and project e
 
 * xUnit : Testing framework used to automate, write, run and evaluate the project based on tests created. 
 
-* 
+* Spectre.Console : Table creation, user input handling, mode selection handling 
 
 # Project Set Up
+* Ensure you have proper tools organized and installed on your local machine
+ * .NET SDK : Development platform used to build, test and run the application. 
+
+ * Git : Versioning platform used to store, clone, update, and manage the code through its life cycle. 
+
+ * xUnit : Testing framework used to automate, write, run and evaluate the project based on tests created. 
 
 ### Clone the repository 
 To clone the repo to your local machine, run the following command:
