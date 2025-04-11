@@ -1,5 +1,5 @@
 #  How to use this application. 
-###This is a simple application to track workouts for users and groups of users and allow them to look at past workout in the form of a report, analyze a particular workout.
+### This is a simple application to track workouts for users and groups of users and allow them to look at past workout in the form of a report, analyze a particular workout.
 
 ## Step 1: Download Latest Executable release
 1. Go to latest release [WorkoutTracker](https://github.com/danebishop/CS690-WorkoutTracker/releases)
