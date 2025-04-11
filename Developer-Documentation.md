@@ -32,3 +32,18 @@ To clone the repo to your local machine, run the following command:
   * Once in the .Tests directory, run the following command
 `dotnet test`
   * This will execute all test files in the test folder
+
+
+# Development Practices Used
+1. Branching 
+  * A new branch was created for any changes, there by protecting the main branch for use by other developers
+  * Naming convention for merge of branches - featureaddedoraltered/ or bugfix/.
+2. Commits and Pushing 
+  * Ensure you have tested all changes before attempting to commit / push
+  * Ensure that when you commit your changes you enclude a descriptive message explaining what changes have been made
+  * Ensure you push your changes to remote repo (git): `git push origin`
+3. Create Pull Request
+  * Ensure descripton of changes, issues fixed, or features added 
+  * Ensure changes are tested and passed in repo
+  * Then pull branch back to main on GitHub
+4. 
