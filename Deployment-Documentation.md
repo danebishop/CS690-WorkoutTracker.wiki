@@ -1,6 +1,16 @@
 #  How to use this application. 
 ### This is a simple application to track workouts for users and groups of users and allow them to look at past workout in the form of a report, analyze a particular workout.
 
+## Requirements 
+Before installing WorkoutTracker, ensure you have the following installe don your local machine
+* **.NET SDK:** [Version 8.0 or Later ](https://dotnet.microsoft.com/en-us/download)
+* **Git:** [Ensure you have Git installed and configured ](https://git-scm.com/downloads)
+* **Text Editor / IDE :** Visual Studio Code, Visual Studio, or any IDE you prefer
+* Make sure you verify instlalations before continuing - Open a terminal and run the following commands
+`dotnet --version  # Should return .NET SDK version`
+`git --version     # Should return Git version`
+
+
 ## Step 1: Download Latest Executable release
 1. Go to latest release [WorkoutTracker](https://github.com/danebishop/CS690-WorkoutTracker/releases)
 2. Download the enclosed zip file for the latest version
