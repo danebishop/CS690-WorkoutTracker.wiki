@@ -8,6 +8,7 @@ Before installing WorkoutTracker, ensure you have the following installe don you
 * **Text Editor / IDE :** Visual Studio Code, Visual Studio, or any IDE you prefer
 * Make sure you verify instlalations before continuing - Open a terminal and run the following commands
 `dotnet --version  # Should return .NET SDK version`
+
 `git --version     # Should return Git version`
 
 
